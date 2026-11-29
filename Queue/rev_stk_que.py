@@ -3,7 +3,6 @@ class Node:
         self.data = val
         self.next = None
 
-
 class Stack:
     def __init__(self):
         self.top = None
@@ -76,11 +75,12 @@ def reverse2(s1):
     # Transfer Stack to Queue
     while not s1.isempty():
         q1.enqueue(s1.pop())
-
+    print("queue got :")
+    q1.see()
     # Transfer Queue to Stack
     while not q1.isempty():
         s2.push(q1.dequeue())
-
+    
     return s2
 
 
@@ -100,3 +100,4 @@ s2 = reverse2(s1)
 
 print("Reversed Stack:")
 s2.see()
+   

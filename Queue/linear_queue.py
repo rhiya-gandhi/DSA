@@ -20,12 +20,17 @@ class LQueue:
         temp = self.front
         print("deleted node", temp.data)
         self.front = self.front.next
-        if self.front == None: #if there is only one node
+        if self.front == None: #if there is only one node and that also we delete
             print("queue is empty now")
             self.rear = None
         temp= None
+    def is_empty(self):
+        return self.front is None
+
     def see (self):
         temp = self.front
+        if self.is_empty():
+            print("empty queue")
         while temp:
             print(temp.data, end = "->")
             temp = temp.next

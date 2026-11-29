@@ -42,10 +42,10 @@ class Stack:
             temp = temp.next
 
     def reverse(self, stack2):
-        temp = self.top
+        temp = self.top #pointer to visit previous stack 
         while temp:
-            stack2.push2(Node(temp.data))
-            temp = temp.next
+            stack2.push2(Node(temp.data)) #takes the value and makes it a new node to add in stack 2
+            temp = temp.next #pointer moves forward
 
 
 stack = Stack()

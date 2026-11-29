@@ -1,3 +1,7 @@
+# Remember:
+# - Smaller priority number = Higher priority.
+# - Larger priority number = Lower priority.
+
 class node:
     def __init__(self,val,pri):
         self.data = val
@@ -17,15 +21,13 @@ class Priority:
             self.front = new
             return
         else:
-            temp=self.front
-            while temp.next:
-                if new.priority <= temp.priority:
-                    break
-                else:
-                    prev=temp
-                    temp=temp.next
-                prev.next=new
-                new.next=temp
+            temp = self.front
+
+        while temp.next and temp.next.priority <= new.priority: #check next node exists
+            temp = temp.next #If the next node has a smaller or equal priority number, we move forward.
+        #f the next node has a greater priority number, we stop
+        new.next = temp.next
+        temp.next = new
 
     def display(self):
         temp=self.front
@@ -38,4 +40,5 @@ pq=Priority()
 pq.enqueue(node(100,2))
 pq.enqueue(node(200,3))
 pq.enqueue(node(400,1))
+pq.enqueue(node(500,1.5))
 pq.display()
