@@ -80,7 +80,6 @@ def reverse2(s1):
     # Transfer Queue to Stack
     while not q1.isempty():
         s2.push(q1.dequeue())
-    
     return s2
 
 

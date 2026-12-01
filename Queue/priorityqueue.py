@@ -23,12 +23,18 @@ class Priority:
         else:
             temp = self.front
 
-        while temp.next and temp.next.priority <= new.priority: #check next node exists
-            temp = temp.next #If the next node has a smaller or equal priority number, we move forward.
+            while temp.next and temp.next.priority <= new.priority: #check next node exists
+                temp = temp.next #If the next node has a smaller or equal priority number, we move forward.
         #f the next node has a greater priority number, we stop
-        new.next = temp.next
-        temp.next = new
+            new.next = temp.next
+            temp.next = new
 
+    def dequeue(self):
+        temp = self.front
+        print("deleted element: ", temp.data)
+        temp.next = self.front
+        temp = None
+        
     def display(self):
         temp=self.front
         while temp:

@@ -1,7 +1,7 @@
 class node:
     def __init__(self, value):
         self.data = value
-        self.next = None
+        self.next = None    
 class LQueue:
     def __init__(self):
         self.front=self.rear=None
