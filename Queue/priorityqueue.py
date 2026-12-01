@@ -29,12 +29,6 @@ class Priority:
             new.next = temp.next
             temp.next = new
 
-    def dequeue(self):
-        temp = self.front
-        print("deleted element: ", temp.data)
-        temp.next = self.front
-        temp = None
-        
     def display(self):
         temp=self.front
         while temp:

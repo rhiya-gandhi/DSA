@@ -27,6 +27,7 @@ class BST:
                         return
                     else:
                         temp = temp.right
+
     def inorder(self, rt):
             if rt is None:
                 return
@@ -52,15 +53,18 @@ class BST:
     def del_node(self,rt,val): #here rt is the current node while searching
         if rt is None:
             return rt
+        
         if val < rt.data: #search the node to be deleted in left subtree
             rt.left = self.del_node(rt.left , val)
         elif val > rt.data: #to search right subtree
             rt.right = self.del_node(rt.right , val)
+
         else: #here the value is found so we go further to check its child
             if rt.left is None: #node with right child only 
                 return rt.right #return right child i.e we assign rt s parent to this right child
             if rt.right is None: #node with left child only 
                 return rt.left
+            
             #when node has both left and right child 
             succ = self.get_successor(rt)
             rt.data = succ.data #replacing data

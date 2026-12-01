@@ -50,6 +50,7 @@ class BST:
             self.postorder(rt.left)
             self.postorder(rt.right)
             print(rt.data, end=" ")
+            
     def findminmax(self):
         temp=self.root
         while temp.left:
