@@ -17,7 +17,6 @@ def quick_sort(arr,low,high):
         p = partition(arr,low,high) #p is the position of pivot
         quick_sort(arr,low,p - 1)
         quick_sort(arr,p+1,high)
-
 arr = [45,23,67,12,89,34,10]
 quick_sort(arr,0,len(arr)-1)
 print("sorted array: ", arr)
