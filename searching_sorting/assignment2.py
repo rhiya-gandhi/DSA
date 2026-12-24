@@ -15,7 +15,7 @@ def quick_sort(arr,low,high): #this fucntion will be called recursively
             while(i<= high and arr[i]<= pivot): 
                 i+=1
             while j >= low and arr[j] > pivot:
-                j-=1
+                j-=1    
             if i < j:
                 arr[i],arr[j]=arr[j],arr[i]
         arr[low],arr[j]=arr[j],arr[low] #pivot element switch when i n j cross paths 

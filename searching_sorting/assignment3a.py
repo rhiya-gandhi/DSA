@@ -7,11 +7,10 @@ for i in range(n):
     arr.append(num)
 
 def bubble(arr):
-    for i in range(len(arr)):
-        for j in range(len(arr)-1):
+    for i in range(len(arr)-1): #outer loop controls the passes #-1 to avoid that extra pass where all are already in correct pos
+        for j in range(len(arr)-1-i): #to compare -i to avoid comparing the correct pos element
             if arr[j]>arr[j+1]:
                 arr[j],arr[j+1]=arr[j+1],arr[j] #swap elements
 
 bubble(arr)
 print(arr)
-
