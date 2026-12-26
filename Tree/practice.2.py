@@ -21,6 +21,7 @@ class BST:
                         return 
                     else:
                         temp = temp.left
+
                 elif nn.data >= temp.data:
                     if temp.right is None:
                         temp.right = nn
@@ -112,4 +113,7 @@ b1.count(b1.root)
 print("leafn", b1.leafcnt)
 print("nonleaf", b1.nonleafcnt)
 print("all cnt", b1.cnt)
+
+
+
 
