@@ -1,11 +1,16 @@
-# arr=[10,5,2,80]
-# def bubble(arr):
+# n = int(input("len of arry: "))
+# arr = []
+# for i in range (n):
+#     nn=int(input("enter number: "))
+#     arr.append(nn)
+
+# def bubble_sort(arr):
 #     for i in range (len(arr)-1):
-#         for j in range (len(arr)-1-i):
+#         for j in range (len(arr)-i-1):
 #             if arr[j]>arr[j+1]:
 #                 arr[j],arr[j+1]=arr[j+1],arr[j]
-#     print(arr)
-# bubble(arr)
+# print(arr)
+# bubble_sort(arr)
 
 # def binary_search(arr):
 #     low = 0
@@ -26,26 +31,24 @@
 # key = 8
 # binary_search(arr)
 
-# def quick_sort(arr,low,high):
-#     if low < high:
-        
-#         i = low + 1
-#         j = len(arr)-1
-#         pivot = arr[low]
-#         while i<j:
-#             while i<=high and arr[i]< pivot: #first check index then the element of the index +
-#                 i +=1
-#             while j > low  and arr[j]> pivot:
-#                 j-=1
-#             if i<j: 
-#                 arr[i],arr[j]=arr[j],arr[i]
-#         arr[low],arr[j]=arr[j],arr[low] #partition happens here where left has small n right has large number 
-#         p = j 
-#         quick_sort(arr,low,p-1)
-#         quick_sort(arr,p+1,high)
-
-# arr = [10,20,4,3,60,22,2]
-# quick_sort(arr,0,len(arr)-1)
-# print(arr)
+def quicksort(arr,low,high):
+    if low < high:
+        i = low + 1
+        j = len(arr)-1
+        pivot = arr[low]
+        while i < j :
+            while i <= high and arr[i]<pivot:
+                i+=1
+            while j > low and arr[j]>pivot:
+                j-=1
+            if i<j:
+                arr[i],arr[j]=arr[j],arr[i]
+        arr[low],arr[j]=arr[j],arr[low]
+        p = j
+        quicksort(arr,low,p-1)
+        quicksort(arr,p+1,high)
+arr = [3,52,1,4,543,9]
+quicksort(arr,0,len(arr)-1)
+print(arr)
 
 
